@@ -14,7 +14,7 @@
      See the License for the specific language governing permissions and
      limitations under the License.
 -->
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
   <string name="device_title">Definições adicionais</string>
   <string name="device_summary">Ajustar definições de dispositivo</string>
   <string name="advanced_settings">Configurações Avançadas</string>
@@ -136,4 +136,6 @@
   <string name="doze_category_summary">Configurar quando acordar a tela para notificações</string>
   <string name="buttons_title">Botões</string>
   <string name="swap_back_recents_title">Trocar as teclas \"voltar\" e \"recentes\"</string>
+  <string name="notification_slider_extradim_off">Desligado</string>
+  <string name="notification_slider_nightlight_off">Desligado</string>
 </resources>

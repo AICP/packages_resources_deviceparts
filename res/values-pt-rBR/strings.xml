@@ -14,7 +14,7 @@
      See the License for the specific language governing permissions and
      limitations under the License.
 -->
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
   <string name="device_title">Configurações adicionais do dispositivo</string>
   <string name="device_summary">Ajustar configurações únicas do dispositivo</string>
   <string name="advanced_settings">Configurações avançadas</string>
@@ -144,4 +144,6 @@
   <string name="display_min_refresh_rate_title">Taxa de atualização mínima</string>
   <string name="speakerprotection_summary">Recurso de proteção do alto-falante</string>
   <string name="speakerprotection_title">Proteção do alto-falante</string>
+  <string name="notification_slider_extradim_off">Desativado</string>
+  <string name="notification_slider_nightlight_off">Desativado</string>
 </resources>
